@@ -443,14 +443,16 @@ credit = "1234-5678-9876"
 
 fruit = 'APPLE'
 
-letter = str(input('GUess the letter == '))
 
 while True:
-      if letter in fruit:
+    letter = str(input('GUess the letter == '))
+
+
+    if letter in fruit:
          print("Letter is Found")
          break
-      else:
+    else:
        print("Letter is not Foud")    
-    
+print() 
 
 
