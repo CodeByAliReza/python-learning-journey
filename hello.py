@@ -441,18 +441,60 @@ credit = "1234-5678-9876"
 
 #-Membership Operator ----( in and not in )------------------------------------------------------------
 
-fruit = 'APPLE'
+# fruit = 'APPLE'
+# while True:
+#     letter = str(input('GUess the letter == ')).upper()
 
 
-while True:
-    letter = str(input('GUess the letter == ')).upper()
+#     if letter in fruit:
+#          print("Letter is Found")
+#          break
+#     else:
+#        print("Letter is not Foud")    
+# print() 
 
 
-    if letter in fruit:
-         print("Letter is Found")
-         break
-    else:
-       print("Letter is not Foud")    
-print() 
+# grades = {
+#     'Ali' : 'A',
+#     'Hassan':'B',
+#     'Ali Raza' : 'A',
+#     'Ali Hussain' : 'A'
+# }
+
+
+
+
+
+
+# # name = str(input('Enter the name == ')).capitalize()
+
+# # if name in grades:
+# #     print(f'the grade of {name} is {grades[name]}')
+
+# target_gradess = str(input('Enter the Grade == ')).capitalize()
+
+
+# for name,grade in grades.items():
+#     if target_gradess == grade:
+#         print(f' { name} has got the Grade ==> {grade}')
+       
+# print('Student Not found') 
+
+# List comprehensives - short form to develop List ----------------------------------------------------------------------------
+# Mechanism = Operation for variable in Collection(iterable) if condition
+
+double = [x+1 for x in range(1,11)]
+print(double)
+
+fruits = ['apple', 'banana', 'mango']
+fruits = [ fruit[0].upper() for fruit in fruits]
+print(fruits)
+
+#focusing on Condition
+
+# nums = [1,2,-3,-4,-5,6]
+
+# numbs = [num for num in nums if not num<0]
+# print(numbs)
 
 
