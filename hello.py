@@ -445,7 +445,7 @@ fruit = 'APPLE'
 
 
 while True:
-    letter = str(input('GUess the letter == '))
+    letter = str(input('GUess the letter == ')).upper()
 
 
     if letter in fruit:
