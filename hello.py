@@ -483,12 +483,12 @@ credit = "1234-5678-9876"
 # List comprehensives - short form to develop List ----------------------------------------------------------------------------
 # Mechanism = Operation for variable in Collection(iterable) if condition
 
-double = [x+1 for x in range(1,11)]
-print(double)
+# double = [x+1 for x in range(1,11)]
+# print(double)
 
-fruits = ['apple', 'banana', 'mango']
-fruits = [ fruit[0].upper() for fruit in fruits]
-print(fruits)
+# fruits = ['apple', 'banana', 'mango']
+# fruits = [ fruit[0].upper() for fruit in fruits]
+# print(fruits)
 
 #focusing on Condition
 
@@ -498,3 +498,64 @@ print(fruits)
 # print(numbs)
 
 
+# match-case System ( switch ) -----------------------------------------------------------------------------
+
+# def day_of_week(day):
+#     match day:
+#         case 1:
+#             return 'Its Saturday'
+#         case 2:
+#             return 'Its Sunday'
+#         case 3:
+#             return 'Its Monday'
+#         case 4:
+#             return 'Its Tuesday'
+#         case 5:
+#             return 'Its Wednesday'
+#         case 6:
+#             return 'Its Thursday'
+#         case 7:
+#             return 'Its Friday'     
+#         case _:
+#             return 'Not Valid Day'   
+
+
+# print(day_of_week(55))
+
+#-------- MODULE ------------------------------------------------------------------------------------------------
+
+# module = used to import a file containing code to our own code base ( could be built-in modules or custom made modules )
+# import math as ma
+# from math import e
+
+# a,b,c,d =1,2,3,4
+
+# print(ma.e ** a)
+# print(ma.e ** b)
+# print(ma.e ** c)
+# print(ma.e ** d)
+
+#custom module and import
+# import example as example
+# print(f'the square is = {example.Sqaure(2)}')
+
+#-----------------------------------------------------------------------
+
+#----------------------------------------------------------------------------------
+# Scope Resolution ==> Local, Enclosing, Global, Built in ( LEGB) 
+#----------------------------------------------------------------------------------
+# L — Local: Variables created inside the current function.
+# E — Enclosing: Variables from an outer function (when a function is nested inside another function).
+# G — Global: Top-level variables defined in the file/module.
+# B — Built-in: Python's built-in names (len, print, sum, max, etc.).
+
+# def fn1 ():
+#     a=1
+#     print(a)
+
+# def fn2():
+#     a=2
+#     print(a)    
+
+# fn1()
+# fn2()
