@@ -19,8 +19,7 @@ for letter in text:
 print(text)
 print(cypher_text)
 
-#decryption
-
+#Decryption
 text = input('Enter same Cipher to decrypt == ')
 plain_text=''
 for letter in text:
